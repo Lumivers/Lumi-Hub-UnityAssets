@@ -1,0 +1,16 @@
+LumiHubVoiceBridge Quick Start
+
+1) In Unity scene, create an empty GameObject named LumiHubBridge.
+2) Add component: LumiHubVoiceBridge.
+3) Assign an AudioSource to Output Audio Source.
+4) Fill wsUrl (default ws://127.0.0.1:8765), username/password, and voiceId.
+5) Make sure Host side is running and DASHSCOPE_API_KEY is configured.
+6) Press Play in Unity.
+7) Call SpeakSample() from inspector context menu or another script.
+
+Notes:
+- Current host provider returns MP3 chunks from full synthesis result.
+- This bridge buffers chunks and plays after TTS_STREAM_END.
+- Interrupt still works: call InterruptAsync() to stop local playback and send VOICE_INTERRUPT.
+- SpeakAsync now interrupts the active turn first (if enabled), then sends a new request.
+- Auto reconnect is available and enabled by default; tune delays in the Reliability section.

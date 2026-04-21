@@ -1,0 +1,42 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Unity cache files
+*.tmp
+*.log
+*.bak
+*.swp
+*.pidb.meta
+*.pdb
+*.mdb
+
+# Crash and profiler artifacts
+sysinfo.txt
+*.stacktrace
+*.dmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep Unity metadata and project settings tracked
+# Do not ignore .meta files.
